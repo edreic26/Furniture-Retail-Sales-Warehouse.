@@ -1,0 +1,6 @@
+sale_id,retailer,product_code,sale_date,units_sold,gross_sales,discount_amount
+1,Retailer_A,MODEL_001,2026-01-01,10,1000,50
+2,Retailer_A,MODEL_002,2026-01-01,5,750,0
+3,Retailer_B,MODEL_001,2026-01-02,7,700,35
+4,Retailer_B,MODEL_003,2026-01-02,3,450,15
+5, retailer_a , model_001 ,2026-01-03,2,200,0

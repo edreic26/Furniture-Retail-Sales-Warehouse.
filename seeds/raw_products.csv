@@ -1,0 +1,5 @@
+product_code,product_name,product_category,collection,standard_unit_price,is_active
+MODEL_001,Arden Sofa,Living Room,Arden,100.00,true
+MODEL_002,Camden Office Chair,Office,Camden,150.00,true
+MODEL_003,Oakridge Dining Table,Dining,Oakridge,150.00,true
+ model_004 , Storage Bench , Entryway ,Essential,80.00,false

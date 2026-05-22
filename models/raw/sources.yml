@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_retailer_sales
+        description: Fake raw retailer sales CSV source.
+        meta:
+          external_location: "{% raw %}read_csv('seeds/raw_retailer_sales.csv', header=true, delim=',', auto_detect=false, strict_mode=false, columns={{'sale_id':'INTEGER','retailer':'VARCHAR','product_code':'VARCHAR','sale_date':'DATE','units_sold':'INTEGER','gross_sales':'DOUBLE','discount_amount':'DOUBLE'}}){% endraw %}"
+
+      - name: raw_products
+        description: Fake raw product catalog CSV source.
+        meta:
+          external_location: "{% raw %}read_csv('seeds/raw_products.csv', header=true, delim=',', auto_detect=false, strict_mode=false, columns={{'product_code':'VARCHAR','product_name':'VARCHAR','product_category':'VARCHAR','collection':'VARCHAR','standard_unit_price':'DOUBLE','is_active':'BOOLEAN'}}){% endraw %}"

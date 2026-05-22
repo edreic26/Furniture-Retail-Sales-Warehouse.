@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: raw_retailer_sales
+        description: Fake raw retailer sales data loaded from CSV seed.
+        config:
+          external_location: "read_csv('seeds/raw_retailer_sales.csv', auto_detect=false, delim=',', header=true, strict_mode=false, columns={'sale_id': 'INTEGER', 'retailer': 'VARCHAR', 'product_code': 'VARCHAR', 'sale_date': 'DATE', 'units_sold': 'INTEGER', 'gross_sales': 'INTEGER', 'discount_amount': 'INTEGER'})"
+          formatter: oldstyle
